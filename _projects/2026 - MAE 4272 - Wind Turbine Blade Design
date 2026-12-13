@@ -10,7 +10,7 @@ image: /assets/images/Blade-airfoil.png
 
 **Project overview:** What you were asked to design and why
 
-**Design process:** Key decisions, iterations, or modeling steps your team performed
+**Design process:** 
 
 Our design began with the results and power curves from Lab 4. As seen in the figure below, the blades that performed the best were blades 6 and 7. However, trends between other blades proved to be important in determining our new design. The difference between blades 3 and 4 as well as 5 and 7 is that one had camber and the other was symmetric. The cambered blade performed better in both instances. The difference between blades 4 and 7 is that one had a twist and the other didn’t, with the twisted blade performing better. The other design consideration was the taper of the blade. Additionally, a longer blade performed better than a shorter one, as seen with the comparison of blades 2 and 7. With only one blade not tapered, it was difficult to get an accurate comparison, but the non tapered blade performed the best out of the 7 blades, making us lean to a design that was only slightly tapered, a mix between the blades in Lab 4. Our final design included a cambered airfoil, a twisted blade, and a tapered blade, but with a new way of calculating each throughout the blade.
 
@@ -18,11 +18,11 @@ Using our constraints in which the blade could not be longer than 6 inches, and 
 
 **Testing summary:** How the blades were tested and what data you analyzed
 
-**My contribution:** Briefly describe what you worked on
+**My contribution:** 
 
 For this project my task was to design the blade in its entirety. I did the math behind the taper and pitch angle, created the excel to import into Fusion 360, and made the blade itself in Fusion. Below is the excel table I made for the blade, as well as photos from Fusion, and the final blade in the wind tunnel. 
 
-**Figures:** Plots, CAD image, and photos 
+**Figures:**  
 
 **Blade parameters**
 
