@@ -200,4 +200,38 @@ footer {
   transform: translateX(-4px);
 }
 
+.table-scroll {
+  width: 100%;
+  overflow-x: auto;
+  margin: 1rem 0;
+}
+
+.blade-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.blade-table th,
+.blade-table td {
+  border: 1px solid #aeb3bd;
+  padding: 0.45rem 0.6rem;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.blade-table th:first-child,
+.blade-table td:first-child {
+  text-align: center;
+}
+
+.blade-table th {
+  background: $primary-color;
+  color: $background-color;
+}
+
+.blade-table tbody tr:nth-child(even) {
+  background: rgba(128, 128, 128, 0.12);
+}
+
 

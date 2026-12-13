@@ -3,7 +3,7 @@ layout: project
 title: MAE4272 Wind Turbine Blade Design
 description: Project
 technologies: [Fusion 360, MATLAB, ANSYS]
-image: /assets/images/737MAX.png
+image: /assets/images/Blade-airfoil.png
 ---
 
 <br>
@@ -23,3 +23,49 @@ Using our constraints in which the blade could not be longer than 6 inches, and 
 For this project my task was to design the blade in its entirety. I did the math behind the taper and pitch angle, created the excel to import into Fusion 360, and made the blade itself in Fusion. Below is the excel table I made for the blade, as well as photos from Fusion, and the final blade in the wind tunnel. 
 
 **Figures:** Plots, CAD image, and photos 
+
+**Blade parameters**
+
+<div class="table-scroll">
+<table class="blade-table">
+  <thead>
+    <tr>
+      <th>Station</th>
+      <th>Chord (mm)</th>
+      <th>Quarter-chord offset (mm)</th>
+      <th>Pitch angle (&deg;)</th>
+      <th>Spanwise position (mm)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>1</td><td>39.06492</td><td>9.76623</td><td>26.07</td><td>0</td></tr>
+    <tr><td>2</td><td>38.24250</td><td>9.560625</td><td>21.54</td><td>7.68683</td></tr>
+    <tr><td>3</td><td>37.42009</td><td>9.3550225</td><td>18.06</td><td>15.37367</td></tr>
+    <tr><td>4</td><td>36.59767</td><td>9.1494175</td><td>15.32</td><td>23.06050</td></tr>
+    <tr><td>5</td><td>35.77525</td><td>8.9438125</td><td>13.12</td><td>30.74733</td></tr>
+    <tr><td>6</td><td>34.95282</td><td>8.738205</td><td>11.32</td><td>38.43425</td></tr>
+    <tr><td>7</td><td>34.13040</td><td>8.532600</td><td>9.83</td><td>46.12109</td></tr>
+    <tr><td>8</td><td>33.30798</td><td>8.326995</td><td>8.56</td><td>53.80792</td></tr>
+    <tr><td>9</td><td>32.48557</td><td>8.1213925</td><td>7.48</td><td>61.49475</td></tr>
+    <tr><td>10</td><td>31.66315</td><td>7.9157875</td><td>6.55</td><td>69.18158</td></tr>
+    <tr><td>11</td><td>30.84073</td><td>7.7101825</td><td>5.73</td><td>76.86842</td></tr>
+    <tr><td>12</td><td>30.01831</td><td>7.5045775</td><td>5.01</td><td>84.55525</td></tr>
+    <tr><td>13</td><td>29.19589</td><td>7.2989725</td><td>4.38</td><td>92.24208</td></tr>
+    <tr><td>14</td><td>28.37347</td><td>7.0933675</td><td>3.81</td><td>99.92891</td></tr>
+    <tr><td>15</td><td>27.55106</td><td>6.887765</td><td>3.30</td><td>107.61575</td></tr>
+    <tr><td>16</td><td>26.72863</td><td>6.6821575</td><td>2.85</td><td>115.30267</td></tr>
+    <tr><td>17</td><td>25.90621</td><td>6.4765525</td><td>2.43</td><td>122.98950</td></tr>
+    <tr><td>18</td><td>25.08379</td><td>6.2709475</td><td>2.05</td><td>130.67633</td></tr>
+    <tr><td>19</td><td>24.26137</td><td>6.0653425</td><td>1.70</td><td>138.36317</td></tr>
+    <tr><td>20</td><td>23.43895</td><td>5.8597375</td><td>1.39</td><td>146.05000</td></tr>
+  </tbody>
+</table>
+</div>
+
+<p><a href="{{ '/assets/files/blade_parameters_actual.csv' | relative_url }}" download>Download the Excel-compatible CSV table</a></p>
+
+
+
+<img src="{{ '/assets/images/Blade-airfoil.png' | relative_url }}" alt="Blade CAD View" style="max-width:100%;height:auto;border-radius:6px;">
+
+<img src="{{ '/assets/images/Blade-length.png' | relative_url }}" alt="Blade CAD View" style="max-width:100%;height:auto;border-radius:6px;">

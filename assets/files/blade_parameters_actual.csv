@@ -1,0 +1,81 @@
+Name,Unit,Expression,Value,Comments,Favorite
+c01,,39.06492,39.06492,Station 1 chord,0
+q01,mm,9.76623,9.76623,Station 1 quarter chord offset,0
+p01,deg,26.07,26.07,Station 1 pitch angle,0
+z01,mm,0,0,Station 1 spanwise position,0
+c02,,38.2425,38.2425,Station 2 chord,0
+q02,mm,9.560625,9.560625,Station 2 quarter chord offset,0
+p02,deg,21.54,21.54,Station 2 pitch angle,0
+z02,mm,-7.68683,7.68683,Station 2 spanwise position,0
+c03,,37.42009,37.42009,Station 3 chord,0
+q03,mm,9.3550225,9.3550225,Station 3 quarter chord offset,0
+p03,deg,18.06,18.06,Station 3 pitch angle,0
+z03,mm,-15.37367,15.37367,Station 3 spanwise position,0
+c04,,36.59767,36.59767,Station 4 chord,0
+q04,mm,9.1494175,9.1494175,Station 4 quarter chord offset,0
+p04,deg,15.32,15.32,Station 4 pitch angle,0
+z04,mm,-23.0605,23.0605,Station 4 spanwise position,0
+c05,,35.77525,35.77525,Station 5 chord,0
+q05,mm,8.9438125,8.9438125,Station 5 quarter chord offset,0
+p05,deg,13.12,13.12,Station 5 pitch angle,0
+z05,mm,-30.74733,30.74733,Station 5 spanwise position,0
+c06,,34.95282,34.95282,Station 6 chord,0
+q06,mm,8.738205,8.738205,Station 6 quarter chord offset,0
+p06,deg,11.32,11.32,Station 6 pitch angle,0
+z06,mm,-38.43425,38.43425,Station 6 spanwise position,0
+c07,,34.1304,34.1304,Station 7 chord,0
+q07,mm,8.5326,8.5326,Station 7 quarter chord offset,0
+p07,deg,9.83,9.83,Station 7 pitch angle,0
+z07,mm,-46.12109,46.12109,Station 7 spanwise position,0
+c08,,33.30798,33.30798,Station 8 chord,0
+q08,mm,8.326995,8.326995,Station 8 quarter chord offset,0
+p08,deg,8.56,8.56,Station 8 pitch angle,0
+z08,mm,-53.80792,53.80792,Station 8 spanwise position,0
+c09,,32.48557,32.48557,Station 9 chord,0
+q09,mm,8.1213925,8.1213925,Station 9 quarter chord offset,0
+p09,deg,7.48,7.48,Station 9 pitch angle,0
+z09,mm,-61.49475,61.49475,Station 9 spanwise position,0
+c10,,31.66315,31.66315,Station 10 chord,0
+q10,mm,7.9157875,7.9157875,Station 10 quarter chord offset,0
+p10,deg,6.55,6.55,Station 10 pitch angle,0
+z10,mm,-69.18158,69.18158,Station 10 spanwise position,0
+c11,,30.84073,30.84073,Station 11 chord,0
+q11,mm,7.7101825,7.7101825,Station 11 quarter chord offset,0
+p11,deg,5.73,5.73,Station 11 pitch angle,0
+z11,mm,-76.86842,76.86842,Station 11 spanwise position,0
+c12,,30.01831,30.01831,Station 12 chord,0
+q12,mm,7.5045775,7.5045775,Station 12 quarter chord offset,0
+p12,deg,5.01,5.01,Station 12 pitch angle,0
+z12,mm,-84.55525,84.55525,Station 12 spanwise position,0
+c13,,29.19589,29.19589,Station 13 chord,0
+q13,mm,7.2989725,7.2989725,Station 13 quarter chord offset,0
+p13,deg,4.38,4.38,Station 13 pitch angle,0
+z13,mm,-92.24208,92.24208,Station 13 spanwise position,0
+c14,,28.37347,28.37347,Station 14 chord,0
+q14,mm,7.0933675,7.0933675,Station 14 quarter chord offset,0
+p14,deg,3.81,3.81,Station 14 pitch angle,0
+z14,mm,-99.92891,99.92891,Station 14 spanwise position,0
+c15,,27.55106,27.55106,Station 15 chord,0
+q15,mm,6.887765,6.887765,Station 15 quarter chord offset,0
+p15,deg,3.3,3.3,Station 15 pitch angle,0
+z15,mm,-107.61575,107.61575,Station 15 spanwise position,0
+c16,,26.72863,26.72863,Station 16 chord,0
+q16,mm,6.6821575,6.6821575,Station 16 quarter chord offset,0
+p16,deg,2.85,2.85,Station 16 pitch angle,0
+z16,mm,-115.30267,115.30267,Station 16 spanwise position,0
+c17,,25.90621,25.90621,Station 17 chord,0
+q17,mm,6.4765525,6.4765525,Station 17 quarter chord offset,0
+p17,deg,2.43,2.43,Station 17 pitch angle,0
+z17,mm,-122.9895,122.9895,Station 17 spanwise position,0
+c18,,25.08379,25.08379,Station 18 chord,0
+q18,mm,6.2709475,6.2709475,Station 18 quarter chord offset,0
+p18,deg,2.05,2.05,Station 18 pitch angle,0
+z18,mm,-130.67633,130.67633,Station 18 spanwise position,0
+c19,,24.26137,24.26137,Station 19 chord,0
+q19,mm,6.0653425,6.0653425,Station 19 quarter chord offset,0
+p19,deg,1.7,1.7,Station 19 pitch angle,0
+z19,mm,-138.36317,138.36317,Station 19 spanwise position,0
+c20,,23.43895,23.43895,Station 20 chord,0
+q20,mm,5.8597375,5.8597375,Station 20 quarter chord offset,0
+p20,deg,1.39,1.39,Station 20 pitch angle,0
+z20,mm,-146.05,146.05,Station 20 spanwise position,0
